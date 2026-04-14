@@ -1,0 +1,32 @@
+{
+  "name": "cli-login",
+  "version": "1.0.0",
+  "description": "CLI login tool using Device Code Flow with Kakao OAuth",
+  "main": "dist/index.js",
+  "bin": {
+    "cli-login": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "cli",
+    "login",
+    "oauth",
+    "kakao"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^5.4.1",
+    "commander": "^13.1.0"
+  },
+  "files": [
+    "dist"
+  ],
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "typescript": "^5.8.0"
+  }
+}
